@@ -1,0 +1,48 @@
+.main-container {
+    max-width: 906px;
+    margin: 0 auto;
+}
+
+.main-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 65px;
+    margin-bottom: 130px;
+    flex-wrap: wrap;
+}
+
+.main-card {
+    flex: 1 1 0;
+    max-width: calc(50%-31px);
+}
+
+.main-card-lifestyle {
+    color: var(--greyBeige);
+    font-family: Ubuntu;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    margin-top: 62px;
+    margin-bottom: 32px;
+}
+
+.main-card-title {
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--darkGray);
+    margin-bottom: 40px;
+}
+
+.main-card-text {
+    font-family: Playfair Display;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--darkGray);
+    max-width: 420px;
+}
